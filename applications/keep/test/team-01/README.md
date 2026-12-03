@@ -6,4 +6,6 @@
 
 - [01 · 搜索高亮改写匹配片段的大小写](01-highlight-original-case.md)
 
+- [02 · 重开便签丢失开头空行](keep-02-leading-blank-line.md)
+
 主系统用例见 [12306 第 01 组](../../../12306/test/team-01/README.md)。
