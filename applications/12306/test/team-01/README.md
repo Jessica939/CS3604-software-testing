@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | [01](01-invalid-calendar-date.md) | 黑盒，等价类和边界值 | 7 月 32 日被接受为查询日期 |
 | [02](02-same-name-passengers.md) | 白盒，分支测试 | 新增同名不同护照的乘客覆盖已有乘客 |
-| [03](03-keyword-across-fields.md) | 白盒，条件测试 | 关键词跨字段拼接时出现历史订单误匹配 |
+| [03](03-empty-popular-stations.md) | 白盒，分支测试 | Popular 标签页没有任何可选站点 |
 | [04](04-duplicate-seat.md) | 白盒，循环测试 | 同一订单的两名二等座乘客获得重复座位 |
 | [05](05-refund-stale-result.md) | 白盒，状态转换路径 | 退票成功后关闭弹窗，列表仍显示已退订单 |
 
