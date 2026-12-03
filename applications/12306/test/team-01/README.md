@@ -22,12 +22,24 @@
 
 ### Roxxxannee
 
-以下用例和运行说明位于 `roxy/`，由 [PR #6](https://github.com/code-philia/CS3604-software-testing/pull/6) 单独提交。
+Roxxxannee 在三个独立 PR 中记录了 8 项实测用例。其个人汇总将 R01 标为与第 05 组用例 05 触发同一校验机制，保留实测记录供查阅。 [个人用例汇总及复现说明](https://github.com/Roxxxannee/CS3604-software-testing/blob/948745639959cbfee38854e022af3c9520da026b/applications/12306/test/team-01/roxy/roxy-test-summary.md)
 
-- [R01 · 待出行搜索拒绝带撇号的乘客姓名](https://github.com/Roxxxannee/CS3604-software-testing/blob/93e9e6819ef766450da48aeee79af2b5a3d4de61/applications/12306/test/team-01/roxy/roxy-01-apostrophe-in-passenger-name.md)
+[PR #6](https://github.com/code-philia/CS3604-software-testing/pull/6) · `roxy/`
+
+- [R01 · 待出行搜索拒绝带撇号的乘客姓名](https://github.com/Roxxxannee/CS3604-software-testing/blob/93e9e6819ef766450da48aeee79af2b5a3d4de61/applications/12306/test/team-01/roxy/roxy-01-apostrophe-in-passenger-name.md)（与 [第 05 组用例 05](https://github.com/YAH0723/CS3604-software-testing/blob/3ec618665b47f11993c31c673af76bb3c34e1d03/applications/12306/test/team-05/case-05.md) 重叠）
 - [R02 · 搜索后退票预览缺少车次、出发日期和金额](https://github.com/Roxxxannee/CS3604-software-testing/blob/93e9e6819ef766450da48aeee79af2b5a3d4de61/applications/12306/test/team-01/roxy/roxy-02-refund-preview-after-search.md)
 - [R03 · 再次点击同一指南问题链接未重新定位](https://github.com/Roxxxannee/CS3604-software-testing/blob/93e9e6819ef766450da48aeee79af2b5a3d4de61/applications/12306/test/team-01/roxy/roxy-03-repeat-guide-question-link.md)
-- [复现步骤与运行说明](https://github.com/Roxxxannee/CS3604-software-testing/blob/93e9e6819ef766450da48aeee79af2b5a3d4de61/applications/12306/test/team-01/roxy/README.md)
+
+[PR #12](https://github.com/code-philia/CS3604-software-testing/pull/12) · `roxy-followup/`
+
+- [BB-01 · 新增常用乘客时接受不存在的生日](https://github.com/Roxxxannee/CS3604-software-testing/blob/ad27575e26bb34792ad2826a30b49b33ab48536c/applications/12306/test/team-01/roxy-followup/black-box-01.md)
+- [WB-01 · 迟到的旧查询响应覆盖新日期的结果](https://github.com/Roxxxannee/CS3604-software-testing/blob/ad27575e26bb34792ad2826a30b49b33ab48536c/applications/12306/test/team-01/roxy-followup/white-box-01.md)
+
+[PR #14](https://github.com/code-philia/CS3604-software-testing/pull/14) · `roxy-side/`
+
+- [BB-01 · 键盘切换发车时间排序时按钮失焦](https://github.com/Roxxxannee/CS3604-software-testing/blob/5db1b8998a72c68fb3b55e44d8987662c16811c9/applications/12306/test/team-01/roxy-side/black-box-01-keyboard-sort.md)
+- [WB-01 · 变更手机区号后仍按原区号规则校验](https://github.com/Roxxxannee/CS3604-software-testing/blob/5db1b8998a72c68fb3b55e44d8987662c16811c9/applications/12306/test/team-01/roxy-side/white-box-01-mobile-region.md)
+- [WB-02 · 没有可选乘客时仍能勾选全选](https://github.com/Roxxxannee/CS3604-software-testing/blob/5db1b8998a72c68fb3b55e44d8987662c16811c9/applications/12306/test/team-01/roxy-side/white-box-02-empty-batch-selection.md)
 
 ### qry-Sylvia
 
