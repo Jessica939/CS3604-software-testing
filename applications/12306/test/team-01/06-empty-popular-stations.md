@@ -1,4 +1,4 @@
-# 03 · Popular 标签页没有可选站点
+# 06 · Popular 标签页没有可选站点
 
 需求：[REQ-3.1.1、REQ-3.1.2](../../requirements/requirements.yaml)。首页地点选择器提供 Popular 和字母分组。[课程参考图](../../requirements/reference/location-selector-form.png)中，Popular 已选中，列表包含北京和上海，两座城市都在课程规定的站点目录内。
 
@@ -12,4 +12,4 @@
 
 实际：Popular 显示 `No stations in this group.`，没有任何可选站点。切换到 ABCDE 后可正常选择北京，From 变为 `Beijing`。
 
-[实际结果截图](assets/12306-03-popular.png)
+[实际结果截图](assets/12306-06-popular.png)
